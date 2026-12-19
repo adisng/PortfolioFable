@@ -35,8 +35,13 @@ const projects: Project[] = [
     role: 'Solo',
     timeline: '1 Day',
     live: 'https://emotisense-henna.vercel.app/',
+    github: 'https://github.com/adisng/Emotisense',
     stack: ['Python', 'FastAPI', 'TensorFlow', 'MediaPipe', 'OpenCV', 'React'],
     images: [
+      {
+        src: '/images/project-emotisense.png',
+        alt: 'EmotiSense real-time emotion intelligence dashboard',
+      },
       {
         src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202026-08-23%20at%2004.04.45-XJo4fa5d3sKyxrPjEYuiOMXsNZ9arp.png',
         alt: 'EmotiSense model telemetry dashboard',
