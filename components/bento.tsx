@@ -34,7 +34,7 @@ export function Bento() {
               Aditya <span className="font-serif italic text-muted-foreground">Singh</span>
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">Raipur, India</p>
-            <div className="relative mx-auto mt-6 aspect-[3/4] w-full max-w-[88%] overflow-hidden border-2 border-border">
+            <div className="relative mx-auto mt-6 aspect-[3/4] w-full max-w-[88%] overflow-hidden border-2 border-border lg:h-[360px] lg:aspect-auto">
               <Image src="/images/portrait.jpg" alt="Portrait of Aditya Singh" width={960} height={1280} className="h-auto w-full transition-transform duration-700 hover:scale-105" />
             </div>
             <div className="mt-6 flex items-center justify-center gap-3">
