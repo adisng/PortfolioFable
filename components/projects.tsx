@@ -14,6 +14,7 @@ type Project = {
   timeline: string
   live?: string
   github?: string
+  demo?: string
   stack: string[]
   problem: string
   approach: string
@@ -120,6 +121,31 @@ const projects: Project[] = [
       'Porting Pygame’s game loop to requestAnimationFrame required rethinking update/render separation. Character carousel drag/swipe needed to feel native on mouse and touch.',
     outcome:
       'All 26 Playwright tests passing. Modular codebase extensible for new characters and game modes.',
+  },
+  {
+    id: '05',
+    name: 'Prompt Wars',
+    descriptor: 'Google-themed prompt competition and year-in-review experience',
+    type: 'AI · Product',
+    tags: ['AI', 'Google OAuth', 'Web App'],
+    role: 'Solo',
+    timeline: '—',
+    live: 'https://prmptwars.vercel.app/',
+    github: 'https://github.com/adisng/prmptwars',
+    demo: 'https://app.supademo.com/demo/cmxu540fy07hhqmnp18g16kqi?utm_source=link',
+    stack: ['Next.js', 'TypeScript', 'Google OAuth', 'AI', 'Vercel'],
+    image: {
+      src: '/images/project-prmptwars.png',
+      alt: 'Prompt Wars year-in-review analyst landing screen',
+    },
+    problem:
+      'Prompt experimentation is usually private and disconnected from the people and workflows that make it useful. Prompt Wars turns that work into a focused, shareable competition experience.',
+    approach:
+      'Built a playful Google-inspired interface with a clear sign-in path, guest mode, privacy messaging, and a year-in-review analyst flow. The experience balances a bold visual identity with a low-friction onboarding sequence.',
+    challenges:
+      'The key challenge was making a data-driven experience feel immediate and trustworthy while keeping the first interaction simple. Privacy expectations also had to be communicated before users entered the flow.',
+    outcome:
+      'A polished prompt competition product with Google authentication, guest sample data, and a guided year-in-review experience.',
   },
 ]
 
@@ -373,6 +399,16 @@ function CaseStudyOverlay({
                   className="inline-flex items-center gap-2 border-2 border-border bg-card px-6 py-3 font-mono text-xs font-bold uppercase tracking-widest text-foreground transition-colors hover:border-accent hover:text-accent"
                 >
                   GitHub <ExternalLink className="size-3.5" />
+                </a>
+              )}
+              {project.demo && (
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 border-2 border-border bg-card px-6 py-3 font-mono text-xs font-bold uppercase tracking-widest text-foreground transition-colors hover:border-accent hover:text-accent"
+                >
+                  Walkthrough <ExternalLink className="size-3.5" />
                 </a>
               )}
             </div>
