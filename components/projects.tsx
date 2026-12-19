@@ -129,7 +129,7 @@ const projects: Project[] = [
   },
   {
     id: '05',
-    name: 'Prompt Wars',
+    name: 'Year-in-Review Analyst - Promptwars',
     descriptor: 'Google-themed prompt competition and year-in-review experience',
     type: 'AI · Product',
     tags: ['AI', 'Google OAuth', 'Web App'],
