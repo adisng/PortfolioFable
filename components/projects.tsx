@@ -61,28 +61,6 @@ const projects: Project[] = [
       'Live real-time expression classification across 7 categories with session analytics and visible model limitations.',
   },
   {
-    id: '02',
-    name: 'AutoLeads v2',
-    descriptor: 'Automated lead generation pipeline & CRM integration',
-    type: 'Automation',
-    tags: ['n8n', 'AI', 'FastAPI'],
-    role: 'Solo',
-    timeline: '—',
-    stack: ['n8n', 'FastAPI', 'Google Maps API', 'Google Sheets API', 'WhatsApp', 'Webhooks'],
-    image: {
-      src: '/images/project-pulseboard.png',
-      alt: 'AutoLeads v2 dashboard interface',
-    },
-    problem:
-      'Manual lead generation for local businesses is slow, inconsistent, and does not scale — scraping Google Maps by hand and tracking outreach in spreadsheets creates chaos at volume.',
-    approach:
-      'n8n orchestrates the entire pipeline via three webhooks: search trigger, leads feed, and contacted status update. Google Maps data flows into per-city Google Sheets created dynamically via Sheets API batchUpdate. FastAPI handles backend logic and WhatsApp outreach is triggered post-qualification.',
-    challenges:
-      'Dynamic sheet creation per city required careful batchUpdate sequencing. Deduplication logic across async webhook calls needed idempotency guarantees.',
-    outcome:
-      'Fully automated lead pipeline from search to outreach. Scales across cities without manual intervention.',
-  },
-  {
     id: '03',
     name: 'House Edge',
     descriptor: 'Cinematic browser-based blackjack with interactive 3D dealer',
@@ -104,28 +82,6 @@ const projects: Project[] = [
       'Camera rig behaviour on mobile was the hardest problem. Card texture aliasing at oblique angles required anisotropic filtering tuned per device pixel ratio.',
     outcome:
       'Live cinematic blackjack in the browser with a custom 3D dealer character.',
-  },
-  {
-    id: '04',
-    name: 'Duck Hunter: Definitive Edition',
-    descriptor: 'Retro arcade game faithfully rebuilt in HTML5 Canvas',
-    type: 'Game Dev',
-    tags: ['Canvas', 'Vanilla JS', 'Vite'],
-    role: 'Solo',
-    timeline: '—',
-    stack: ['JavaScript', 'HTML5 Canvas', 'CSS3', 'Vite', 'Playwright'],
-    video: {
-      src: '/videos/demoduck.webm',
-      label: 'Duck Hunter gameplay demo',
-    },
-    problem:
-      'The original Duck Hunt experience has not been faithfully rebuilt for the browser with modern architecture — existing clones are throwaway demos with no polish or extensibility.',
-    approach:
-      'Ported from a Python/Pygame prototype to HTML5 Canvas and vanilla JavaScript. Modular architecture separates game state, rendering, and input layers, with drag/swipe navigation and reduced-motion support.',
-    challenges:
-      'Porting Pygame’s game loop to requestAnimationFrame required rethinking update/render separation. Character carousel drag/swipe needed to feel native on mouse and touch.',
-    outcome:
-      'All 26 Playwright tests passing. Modular codebase extensible for new characters and game modes.',
   },
   {
     id: '05',
@@ -177,7 +133,7 @@ const projects: Project[] = [
   },
 ]
 
-const portfolioOrder = ['01', '05', '06', '03', '02', '04']
+const portfolioOrder = ['01', '05', '06', '03']
 const sortedProjects = portfolioOrder
   .map((id) => projects.find((project) => project.id === id))
   .filter((project): project is Project => Boolean(project))
