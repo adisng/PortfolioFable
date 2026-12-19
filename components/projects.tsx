@@ -162,6 +162,10 @@ const projects: Project[] = [
     timeline: '—',
     github: 'https://github.com/adisng/Kram',
     stack: ['Swift 5.9', 'macOS', 'CoreML', 'Shell Completion'],
+    image: {
+      src: '/images/project-kram.png',
+      alt: 'KRAM terminal folder picker showing quick picks and recent folders',
+    },
     problem:
       'Messy folders are time-consuming to organize, while many file utilities sacrifice safety, privacy, or reversibility for convenience.',
     approach:
