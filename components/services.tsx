@@ -67,7 +67,7 @@ export function Services() {
       <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service, i) => (
           <Reveal key={service.title} delay={(i % 3) * 0.08}>
-            <article className="glass brutal-hover group h-full p-8">
+            <article className="glass brutal-hover group h-full p-5 sm:p-8">
               <div className="flex items-center justify-between">
                 <div className="flex size-12 items-center justify-center border-2 border-border bg-secondary text-accent transition-colors group-hover:border-accent group-hover:bg-accent group-hover:text-accent-foreground">
                   <service.icon className="size-5" aria-hidden="true" />

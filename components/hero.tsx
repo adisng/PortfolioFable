@@ -43,7 +43,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="mb-6 border-2 border-border px-4 py-2 font-mono text-xs font-medium uppercase tracking-[0.4em] text-muted-foreground"
+          className="mb-6 border-2 border-border px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground sm:px-4 sm:text-xs sm:tracking-[0.4em]"
         >
           [ Full Stack &middot; AI &middot; Prompt Engineer ]
         </motion.p>
@@ -52,12 +52,12 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.96, y: 40 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-          className="headline-giant text-[clamp(3.5rem,18vw,17rem)] uppercase text-foreground"
+          className="headline-giant text-[clamp(3.25rem,18vw,17rem)] uppercase text-foreground"
         >
           Aadi
         </motion.h1>
 
-        <p className="mt-6 px-2 font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground sm:tracking-[0.35em] md:text-base">
+        <p className="mt-6 px-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground sm:text-xs sm:tracking-[0.35em] md:text-base">
           <StaggerWords text="Building intelligent products that are" />
         </p>
         <motion.p
