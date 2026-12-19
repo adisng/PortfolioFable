@@ -45,7 +45,7 @@ export function Hero() {
           transition={{ duration: 1, delay: 0.2 }}
           className="mb-6 border-2 border-border px-4 py-2 font-mono text-xs font-medium uppercase tracking-[0.4em] text-muted-foreground"
         >
-          [ Full Stack &middot; AI &middot; Cloud Engineer ]
+          [ Full Stack &middot; AI &middot; Prompt Engineer ]
         </motion.p>
 
         <motion.h1
