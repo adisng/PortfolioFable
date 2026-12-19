@@ -152,6 +152,25 @@ const projects: Project[] = [
     outcome:
       'A polished prompt competition product with Google authentication, guest sample data, and a guided year-in-review experience.',
   },
+  {
+    id: '06',
+    name: 'KRAM',
+    descriptor: 'Ultra-fast, offline file organizer for macOS',
+    type: 'CLI · macOS',
+    tags: ['Swift', 'CLI', 'CoreML'],
+    role: 'Solo',
+    timeline: '—',
+    github: 'https://github.com/adisng/Kram',
+    stack: ['Swift 5.9', 'macOS', 'CoreML', 'Shell Completion'],
+    problem:
+      'Messy folders are time-consuming to organize, while many file utilities sacrifice safety, privacy, or reversibility for convenience.',
+    approach:
+      'Built a zero-dependency native Swift command-line tool that previews proposed file moves, classifies files locally with CoreML and deterministic fallbacks, and keeps every operation in a transaction journal.',
+    challenges:
+      'The core challenge was making automation safe by default. KRAM protects system roots and sensitive dotfiles, blocks symlink escapes and path traversal, avoids overwrites, and supports exact transactional undo.',
+    outcome:
+      'A private, offline macOS organizer with interactive folder picking, smart local classification, dry runs, shell completion, watch mode, usage stats, and reversible file operations.',
+  },
 ]
 
 export function Projects() {
