@@ -72,7 +72,7 @@ function Timeline({ entries }: { entries: Entry[] }) {
 export function Experience() {
   return (
     <>
-      <section className="mx-auto max-w-4xl px-4 py-16 sm:py-24 md:py-32">
+      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8 md:py-32">
         <Reveal>
           <p className="font-mono text-xs font-medium uppercase tracking-[0.4em] text-muted-foreground">
             [ The Journey ]
@@ -87,7 +87,7 @@ export function Experience() {
         <Timeline entries={education} />
       </section>
 
-      <section className="mx-auto max-w-4xl px-4 pb-24 md:pb-32">
+      <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8 md:pb-32">
         <Reveal>
           <p className="font-mono text-xs font-medium uppercase tracking-[0.4em] text-muted-foreground">
             [ Verified ]

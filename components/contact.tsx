@@ -50,7 +50,7 @@ export function Contact() {
         className="animate-drift absolute right-0 top-0 size-96 rounded-full bg-accent/10 blur-[120px]"
       />
 
-      <div className="relative mx-auto max-w-5xl">
+      <div className="relative mx-auto max-w-7xl sm:px-2 lg:px-4">
         <Reveal>
           <h2 className="headline-giant text-balance text-4xl uppercase text-foreground sm:text-5xl md:text-[7rem]">
             Let&apos;s create{' '}
