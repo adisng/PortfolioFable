@@ -24,11 +24,11 @@ export function Bento() {
 
   return (
     <section id="about" className="mx-auto max-w-7xl px-4 py-24 md:py-32">
-      <div className="grid gap-4 lg:grid-cols-3">
+      <div className="grid items-stretch gap-4 lg:grid-cols-3">
 
         {/* Profile card */}
         <Reveal>
-          <article className="glass flex flex-col p-5 sm:p-6">
+          <article className="glass flex h-full flex-col p-5 sm:p-6">
             <p className="mb-3 font-mono text-xs tracking-[0.3em] text-muted-foreground">01/</p>
             <h2 className="text-3xl font-bold tracking-wide text-foreground">
               Aditya <span className="font-serif italic text-muted-foreground">Singh</span>
@@ -49,11 +49,11 @@ export function Bento() {
         </Reveal>
 
         {/* About + Connect column */}
-        <div className="flex flex-col gap-4 lg:col-span-2">
+        <div className="flex h-full flex-col gap-4 lg:col-span-2">
 
           {/* About card */}
           <Reveal delay={0.1}>
-            <article className="glass p-6">
+            <article className="glass h-full p-6">
               <p className="font-mono text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground">02/ About Me</p>
               <h3 className="mt-4 text-2xl font-bold text-foreground">
                 Complete products, <span className="font-serif italic font-normal text-muted-foreground">idea to deployment.</span>
@@ -68,11 +68,11 @@ export function Bento() {
           </Reveal>
 
           {/* Stats + Connect row */}
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid items-stretch gap-4 sm:grid-cols-2">
 
             {/* Stats card */}
             <Reveal delay={0.15}>
-              <article className="glass grid grid-cols-2 gap-px bg-border p-0">
+              <article className="glass grid h-full grid-cols-2 gap-px bg-border p-0">
                 {stats.map((stat) => (
                   <div key={stat.label} className="flex flex-col justify-center bg-card p-4">
                     <p className="text-2xl font-black text-foreground">{stat.value}</p>
@@ -84,7 +84,7 @@ export function Bento() {
 
             {/* Connect card */}
             <Reveal delay={0.2}>
-              <article className="glass flex flex-col p-5 sm:p-6">
+              <article className="glass flex h-full flex-col p-5 sm:p-6">
                 <span className="inline-flex w-fit items-center gap-2 border-2 border-accent bg-secondary px-3 py-1.5 font-mono text-xs font-medium uppercase tracking-wider text-foreground">
                   <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
                   Available for work
