@@ -177,6 +177,11 @@ const projects: Project[] = [
   },
 ]
 
+const portfolioOrder = ['01', '05', '06', '03', '02', '04']
+const sortedProjects = portfolioOrder
+  .map((id) => projects.find((project) => project.id === id))
+  .filter((project): project is Project => Boolean(project))
+
 export function Projects() {
   const [active, setActive] = useState<Project | null>(null)
 
@@ -186,11 +191,11 @@ export function Projects() {
     (step: number) => {
       if (!active) return
       const next =
-        (projects.findIndex((item) => item.id === active.id) +
+        (sortedProjects.findIndex((item) => item.id === active.id) +
           step +
-          projects.length) %
-        projects.length
-      setActive(projects[next])
+          sortedProjects.length) %
+        sortedProjects.length
+      setActive(sortedProjects[next])
     },
     [active]
   )
@@ -233,7 +238,7 @@ export function Projects() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {projects.map((project) => (
+          {sortedProjects.map((project) => (
             <ProjectCard
               key={project.id}
               project={project}
